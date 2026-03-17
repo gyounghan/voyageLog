@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Animation.Instant" parent="@android:style/Animation.Activity">
+        <item name="android:windowEnterAnimation">@anim/anim_instant</item>
+        <item name="android:windowExitAnimation">@anim/anim_instant</item>
+    </style>
+
+    <style name="Theme.VoyageLog" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/Animation.Instant</item>
+        <item name="android:statusBarColor">#001f3f</item>
+        <item name="android:navigationBarColor">#001f3f</item>
+        <item name="android:windowBackground">#f8fafc</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

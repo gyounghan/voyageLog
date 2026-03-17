@@ -1,0 +1,56 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local config
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Keystore files (절대 올리면 안됨)
+*.jks
+*.keystore
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APK / AAB
+*.apk
+*.aab
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kotlin
+*.kotlin_module
+
+# IntelliJ
+out/
+
+# Navigation Safe Args
+.navigation/
+
+# Firebase / Google Services (필요하면 제외 가능)
+google-services.json
+
+# NDK
+obj/
+libs/
+
+# Signing
+*.keystore
+
+# temp
+*.tmp
+*.bak

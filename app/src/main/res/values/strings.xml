@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">항해일지</string>
+
+    <!-- Recording Service -->
+    <string name="recording_service_channel_name">항해 기록</string>
+    <string name="recording_service_channel_desc">항해일지 백그라운드 기록 중</string>
+    <string name="recording_service_title">항해일지 기록 중</string>
+    <string name="recording_service_text">항해 경로 자동 기록</string>
+</resources>
